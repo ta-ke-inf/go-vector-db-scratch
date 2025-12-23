@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "dimension": 3,
+  "records": [
+    {
+      "id": "apple",
+      "vector": [
+        1,
+        0,
+        0
+      ],
+      "metadata": {
+        "category": "fruit",
+        "color": "red"
+      }
+    },
+    {
+      "id": "banana",
+      "vector": [
+        0.9,
+        0.1,
+        0
+      ],
+      "metadata": {
+        "category": "fruit",
+        "color": "yellow"
+      }
+    },
+    {
+      "id": "carrot",
+      "vector": [
+        0,
+        1,
+        0
+      ],
+      "metadata": {
+        "category": "vegetable",
+        "color": "orange"
+      }
+    }
+  ]
+}
